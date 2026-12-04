@@ -41,8 +41,11 @@ api:
 
 # Enable OTA
 ota:
-  safe_mode: true
-  password: !secret ota_password
+  - platform: esphome
+    password: !secret ota_password
+
+# Enable Safe Mode
+safe_mode:
 
 # Enable WiFi and AP for captive portal
 wifi:
